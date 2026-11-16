@@ -80,7 +80,8 @@ h3{font-size:17px}
   display:flex;align-items:center;justify-content:space-between;
   gap:16px;height:62px;
 }
-.brand{font:800 15px var(--mono);letter-spacing:.18em;color:#fff}
+.brand{font:800 15px var(--mono);letter-spacing:.18em;color:#fff;display:inline-flex;align-items:center;gap:12px}
+.brand .logo{height:34px;width:auto;border-radius:6px;display:block}
 .brand em{color:var(--accent);font-style:normal}
 .topbar .meta{font:600 10px var(--mono);letter-spacing:.14em;color:var(--mut);text-transform:uppercase;text-align:right}
 .topbar .status{display:inline-flex;align-items:center;gap:7px;color:#7ee2a8;font-weight:700}
@@ -193,7 +194,7 @@ footer{padding:44px 0 90px}
 
 <div class="topbar">
   <div class="container">
-    <div class="brand">ISAAC<em>/</em>WALTON</div>
+    <div class="brand"><img class="logo" src="img/idw-logo.png" width="60" height="34" alt="IDW logo"><span>ISAAC<em>/</em>WALTON</span></div>
     <div class="meta">
       <span class="status">Open to work</span>
       <br>Audio · Broadcast · Corporate AV
